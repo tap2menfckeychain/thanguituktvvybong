@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<meta content="#0a1020" name="theme-color"/>
+<title>K26KTC – ZY PÔNG | 2023 – 2027</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=Courier+Prime:wght@400;700&amp;family=Lora:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="is-locked">
+
+<canvas aria-hidden="true" id="sky"></canvas>
+
+<header class="navbar" id="navbar">
+<a class="brand" href="#anh">K26KTC · ZY PÔNG</a>
+<nav>
+<a data-spy="hanh-trinh" href="#hanh-trinh">Journey</a>
+<a data-spy="tuoi-tre" href="#tuoi-tre">Youth</a>
+<a data-spy="phia-truoc" href="#phia-truoc">Today</a>
+</nav>
+</header>
+
+<button aria-label="Bật / tắt nhạc" class="fab" id="fab" type="button"><i></i><span id="fabIcon">▶</span></button>
+
+<div class="gate" id="gate">
+<div aria-hidden="true" class="orbit">
+<i class="halo"></i><i class="rays"></i>
+<i class="ring r3"></i><i class="ring r2"></i>
+<i class="ring r1"><b style="--k:0"></b><b style="--k:1"></b><b style="--k:2"></b><b style="--k:3"></b><b style="--k:4"></b><b style="--k:5"></b><b style="--k:6"></b><b style="--k:7"></b></i>
+<i class="pulse" style="--k:0"></i><i class="pulse" style="--k:1"></i><i class="pulse" style="--k:2"></i>
+<i class="streak"></i>
+<i class="spk" style="--a:20deg;--d:96px;--t:0.1s"></i><i class="spk" style="--a:65deg;--d:150px;--t:1.2s"></i><i class="spk" style="--a:110deg;--d:84px;--t:2.1s"></i><i class="spk" style="--a:155deg;--d:170px;--t:0.6s"></i><i class="spk" style="--a:200deg;--d:110px;--t:1.8s"></i><i class="spk" style="--a:245deg;--d:160px;--t:2.6s"></i><i class="spk" style="--a:290deg;--d:92px;--t:0.9s"></i><i class="spk" style="--a:335deg;--d:140px;--t:1.5s"></i><i class="spk" style="--a:40deg;--d:190px;--t:2.2s"></i><i class="spk" style="--a:130deg;--d:200px;--t:0.4s"></i><i class="spk" style="--a:225deg;--d:205px;--t:1.1s"></i><i class="spk" style="--a:315deg;--d:196px;--t:2.4s"></i>
+<img alt="K26KTC – ZY PÔNG" class="logo" src="images/logo.svg"/>
+</div>
+<div class="gate-text">
+<h1 class="sr-only">K26KTC – ZY PÔNG</h1>
+
+<p class="gate-line">We had a youth together.</p>
+<button class="btn" id="openGate" type="button">Our Universe</button>
+
+<ul class="members">
+<li style="--i:0">Youth</li>
+<li style="--i:1">Friends</li>
+<li style="--i:2">Memories</li>
+<li style="--i:3">Laughter</li>
+<li style="--i:4">Journey</li>
+<li style="--i:5">Dreams</li>
+<li style="--i:6">Hope</li>
+<li style="--i:7">Forever</li>
+</ul>
+</div>
+</div>
+<main>
+
+
+<section class="sec game" id="game">
+<div class="head" data-reveal="">
+<h2 class="mega">Memory <em>Stars</em></h2>
+<p class="sub">Lật từng ô để tìm hai tấm ảnh kỷ niệm giống nhau.</p>
+</div>
+<div class="gstat" data-reveal="">
+<span>Lượt <b id="gMoves">0</b></span>
+<span>Cặp <b id="gPairs">0</b> / 8</span>
+<button class="g-reset" id="gReset" type="button">Chơi lại</button>
+</div>
+<div class="board" data-reveal="" id="board"></div>
+<div class="g-done" hidden="" id="gDone">
+<p class="g-msg">Đủ cả tám cặp rồi.<br/>Những khoảnh khắc ấy vẫn còn nguyên trong ký ức của chúng mình.</p>
+<p class="g-sub" id="gSub"></p>
+<a class="btn" href="#anh">Cùng nhìn lại</a>
+</div>
+<a class="g-skip" href="#anh" id="gSkip">Bỏ qua ›</a>
+</section>
+
+
+<section class="hero" id="anh">
+<i aria-hidden="true" class="second-star"></i>
+<p class="hero-kicker" data-reveal="">K26KTC - ZY PÔNG 2023 - 2027</p>
+<div class="line" data-reveal="">
+<figure class="pola" style="--r:-3deg; --s:0s">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Ảnh 1</span><img alt="Ảnh kỷ niệm 1" loading="lazy" src="images/photo-01.jpg"/></div>
+<figcaption aria-hidden="true"></figcaption>
+</figure>
+<figure class="pola low" style="--r:2.5deg; --s:-2s">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Ảnh 2</span><img alt="Ảnh kỷ niệm 2" loading="lazy" src="images/photo-02.jpg"/></div>
+<figcaption aria-hidden="true"></figcaption>
+</figure>
+<figure class="pola" style="--r:-2deg; --s:-1s">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Ảnh 3</span><img alt="Ảnh kỷ niệm 3" loading="lazy" src="images/photo-03.jpg"/></div>
+<figcaption aria-hidden="true"></figcaption>
+</figure>
+<figure class="pola low" style="--r:3deg; --s:-3s">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Ảnh 4</span><img alt="Ảnh kỷ niệm 4" loading="lazy" src="images/photo-04.jpg"/></div>
+<figcaption aria-hidden="true"></figcaption>
+</figure>
+</div>
+<h2 class="hero-title" data-reveal="">Chúng ta đã lớn<br/><em>lên cùng nhau.</em></h2>
+<p class="hero-sub" data-reveal="">Có thể khi ta chưa biết,<br/>những năm tháng đó chính là tuổi trẻ của mình.</p>
+<div class="line" data-reveal="">
+<figure class="pola low" style="--r:2.5deg; --s:-4s">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Ảnh 5</span><img alt="Ảnh kỷ niệm 5" loading="lazy" src="images/photo-05.jpg"/></div>
+<figcaption aria-hidden="true"></figcaption>
+</figure>
+<figure class="pola" style="--r:-3deg; --s:-1.5s">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Ảnh 6</span><img alt="Ảnh kỷ niệm 6" loading="lazy" src="images/photo-06.jpg"/></div>
+<figcaption aria-hidden="true"></figcaption>
+</figure>
+<figure class="pola low" style="--r:2deg; --s:-2.5s">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Ảnh 7</span><img alt="Ảnh kỷ niệm 7" loading="lazy" src="images/photo-07.jpg"/></div>
+<figcaption aria-hidden="true"></figcaption>
+</figure>
+<figure class="pola" style="--r:-2.5deg; --s:-3.5s">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Ảnh 8</span><img alt="Ảnh kỷ niệm 8" loading="lazy" src="images/photo-08.jpg"/></div>
+<figcaption aria-hidden="true"></figcaption>
+</figure>
+</div>
+</section>
+
+
+<section class="sec" id="hanh-trinh">
+<div class="head" data-reveal="">
+<h2>The road<br/><em>we've shared</em></h2>
+<p class="sub">Rê chuột (hoặc chạm) vào từng khung ảnh để mở ra.</p>
+</div>
+<div class="memo-lines">
+<div class="line" data-reveal="">
+<figure class="pola memo" style="--r:-2deg; --s:-1s" tabindex="0">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Thay ảnh</span><img alt="Ảnh kỷ niệm 9" loading="lazy" src="images/photo-09.jpg"/>
+<div class="memo-text"><p>Những buổi học muốn trôi nhanh.</p></div></div>
+<figcaption><b>2023 – 2027</b></figcaption>
+</figure>
+<figure class="pola memo" style="--r:2.5deg; --s:-3s" tabindex="0">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Thay ảnh</span><img alt="Ảnh kỷ niệm 10" loading="lazy" src="images/photo-10.jpg"/>
+<div class="memo-text"><p>Những buổi hẹn hò để mong ngóng.</p></div></div>
+<figcaption><b>2023 – 2027</b></figcaption>
+</figure>
+<figure class="pola memo" style="--r:2deg; --s:-2s" tabindex="0">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Thay ảnh</span><img alt="Ảnh kỷ niệm 11" loading="lazy" src="images/photo-11.jpg"/>
+<div class="memo-text"><p>Những cuộc chuyện trò khiến ngày trôi qua nhẹ nhàng hơn một chút.</p></div></div>
+<figcaption><b>2023 – 2027</b></figcaption>
+</figure>
+<figure class="pola memo" style="--r:-2.5deg; --s:-4s" tabindex="0">
+<span class="clip"></span>
+<div class="photo"><span class="ph">Thay ảnh</span><img alt="Ảnh kỷ niệm 12" loading="lazy" src="images/photo-12.jpg"/>
+<div class="memo-text"><p>Có những kỉ niệm khó phai trong lòng, nơi tuổi trẻ sẽ luôn tràn đầy sức sống.</p></div></div>
+<figcaption><b>2023 – 2027</b></figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+
+<section class="sec youth" id="tuoi-tre">
+<div class="head" data-reveal="">
+<h2 class="mega">Our <em>Youth</em></h2>
+</div>
+<div class="notebook" data-reveal="">
+
+<div class="nb-page nb-left">
+<figure class="nb-frame">
+<span class="tape t1"></span><span class="tape t2"></span>
+<div class="photo"><span class="ph">Thay video</span><video id="youthVideo" loop="" muted="" playsinline="" preload="metadata" src="videos/tuoi-tre.mp4"></video><button aria-label="Bật hoặc tắt tiếng video" class="vsound" id="vSound" type="button">Bật tiếng</button></div>
+<figcaption>2023 – 2027</figcaption>
+</figure>
+</div>
+<div aria-hidden="true" class="spiral"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<div class="nb-page nb-right">
+<p class="y-k">We had a youth together.</p>
+<p>Có thể khi ta chưa biết, những năm tháng đó chính là tuổi trẻ của mình.</p>
+<p>Ta có những buổi học muốn trôi nhanh, có những buổi hẹn hò để mong ngóng, những cuộc chuyện trò khiến ngày trôi qua nhẹ nhàng hơn một chút.</p>
+<p>Có những kỉ niệm khó phai trong lòng, nơi tuổi trẻ sẽ luôn tràn đầy sức sống.</p>
+<p>Nhiều năm sau, có thể ta sẽ chẳng nhớ từng chi tiết. Nhưng ta vẫn sẽ nhớ cảm giác được trẻ, được tự do và có những người mà những trang sách đã viết cùng họ đã trở thành một phần của thanh xuân chúng ta.</p>
+</div>
+</div>
+</section>
+
+<section class="sec today" id="phia-truoc">
+<div class="head" data-reveal="">
+<h2 class="mega"><em>Onward</em></h2>
+</div>
+<figure class="paths" id="paths">
+<svg aria-label="Tám con đường hướng về cùng một ngôi sao" role="img" viewbox="0 0 360 290">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="pg" x1="0" x2="0" y1="268" y2="40">
+<stop offset="0" stop-color="#8fb0e0" stop-opacity=".1"></stop><stop offset="1" stop-color="#fff"></stop>
+</lineargradient>
+</defs>
+<polygon class="north" points="180,0 185,17 202,22 185,27 180,44 175,27 158,22 175,17"></polygon>
+<g fill="none" stroke="url(#pg)" stroke-linecap="round" stroke-width="1.1"><path class="pth" d="M180 268 C 180 200, 24 194, 24 124" pathlength="1" style="--i:0"></path><circle class="end" cx="24" cy="124" r="2.6" style="--i:0"></circle><path class="pth" d="M180 268 C 180 192, 66 158, 66 88" pathlength="1" style="--i:1"></path><circle class="end" cx="66" cy="88" r="2.6" style="--i:1"></circle><path class="pth" d="M180 268 C 180 184, 108 132, 108 62" pathlength="1" style="--i:2"></path><circle class="end" cx="108" cy="62" r="2.6" style="--i:2"></circle><path class="pth" d="M180 268 C 180 176, 150 116, 150 46" pathlength="1" style="--i:3"></path><circle class="end" cx="150" cy="46" r="2.6" style="--i:3"></circle><path class="pth" d="M180 268 C 180 200, 210 116, 210 46" pathlength="1" style="--i:4"></path><circle class="end" cx="210" cy="46" r="2.6" style="--i:4"></circle><path class="pth" d="M180 268 C 180 192, 252 132, 252 62" pathlength="1" style="--i:5"></path><circle class="end" cx="252" cy="62" r="2.6" style="--i:5"></circle><path class="pth" d="M180 268 C 180 184, 294 158, 294 88" pathlength="1" style="--i:6"></path><circle class="end" cx="294" cy="88" r="2.6" style="--i:6"></circle><path class="pth" d="M180 268 C 180 176, 336 194, 336 124" pathlength="1" style="--i:7"></path><circle class="end" cx="336" cy="124" r="2.6" style="--i:7"></circle></g>
+<circle cx="180" cy="268" fill="#dfe6f0" r="3"></circle>
+</svg>
+<figcaption>Mỗi người một hướng — vẫn cùng một bầu trời.</figcaption>
+</figure>
+<div class="notes">
+<div class="note" data-reveal="">
+<span class="note-k">Time</span>
+<p>Những ký ức vẫn luôn ở đó.</p>
+</div>
+<div class="note" data-reveal="">
+<span class="note-k">Change</span>
+<p>Chúng ta vẫn đang bước tiếp trên hành trình riêng của mình.</p>
+</div>
+<div class="note" data-reveal="">
+<span class="note-k">Hope</span>
+<p>Và biết đâu, còn những trang giấy chờ chúng ta ở phía trước.</p>
+</div>
+</div>
+<p class="closing" data-reveal="">Những ký ức vẫn luôn ở đó. Chúng ta vẫn đang bước tiếp trên hành trình riêng của mình. Và biết đâu, còn những trang giấy chờ chúng ta ở phía trước.</p>
+</section>
+
+<section class="sec" id="thu">
+<div class="mail" data-reveal="" id="mail">
+<div class="env-wrap">
+<div>
+<button aria-label="Chạm để mở hộp bí mật" class="box" id="box" type="button">
+<span class="box-light"></span>
+<span class="box-lid"><i>✦</i></span>
+<span class="box-body"><b></b></span>
+</button>
+<p class="tap">Một chiếc hộp nhỏ giữ lại điều toi muốn nói.<br/>Chạm để mở.</p>
+</div>
+</div>
+<div class="letter-wrap">
+<div class="letter-clip">
+
+<div class="letter"><span class="stamp">✦</span><p class="date">2023 – 2027</p><p class="to">Ni hao Xiao Ping - người bạn cùng lớp đại học đầu tiên của toi,</p><p>Cảm ơn mom đã là một phần trong tuổi trẻ của toi. Cảm ơn những lúc vui, lúc buồn, lúc giận, lúc hờn chúng ta vẫn ở bên nhau mà không nghỉ chơi để trở thành một phần trong câu chuyện của nhau.</p><p>Mình đã đi được một chặng đường không dài mà cũng chẳng ngắn - 4 năm. Dù thời gian có trôi bao lâu, toi nghĩ khoảng thời gian đại học sẽ luôn là ký ức mà toi nhớ nhất khi gặp những người bạn có thể cùng nói về cách làm đẹp, cách xem tử vi, cách bộc lộ một phần mà bản thân luôn giấu kín.</p><p>Mong rằng những năm tháng ấy sẽ là một chương sách đáng nhớ của tuổi trẻ của chúng ta. Dù cho mai về sau, mình không bên cạnh nhau, mỗi người chúng ta sẽ đạt được điều mình mong muốn và thành công trên con đường của bản thân mình.</p><p class="sign">Vy - KTC - BAV with love</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="final">
+<div class="final-ring" data-reveal=""><img alt="K26KTC – ZY PÔNG" src="images/logo.svg"/></div>
+<h2 class="final-title" data-reveal="">We grew up.<br/>We changed.<br/><em>We remember.</em></h2>
+<p class="final-sub" data-reveal="">And maybe, there are still a few memories left to make.</p>
+<p class="final-foot" data-reveal="">K26KTC - ZY PÔNG 2023 - 2027</p>
+</section>
+</main>
+<audio id="audio" loop="" preload="auto"></audio>
+<div class="sp-bar" hidden="" id="spBar"></div>
+<div class="lightbox" id="lightbox"><img alt=""/></div>
+<script src="script.js"></script>
+</body>
+</html>
